@@ -38,3 +38,4 @@ El formulario está configurado con `data-netlify="true"`. Después de publicar:
 
 ## Privacidad
 La página no publica el teléfono ni el correo personal que aparecen en el CV. El contacto se realiza mediante el formulario. El ORCID sí se muestra como identificador académico público. No se incluye el CV completo como descarga.
+
